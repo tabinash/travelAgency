@@ -1,6 +1,6 @@
 "use client";
 import React from 'react';
-import { ArrowRight, Mountain, Compass, MapPin } from 'lucide-react';
+import { ArrowRight} from 'lucide-react';
 
 const HeroLight = () => {
   return (
@@ -42,7 +42,7 @@ const HeroLight = () => {
             className="text-white text-base md:text-lg max-w-3xl mx-auto font-normal leading-relaxed mb-12"
             style={{ fontFamily: 'Nunito, sans-serif' }}
           >
-            Welcome to Nepal—a land where ancient traditions meet breathtaking landscapes, where every journey becomes a story, and where the Himalayas aren't just mountains, they're legends waiting to be explored.
+            Welcome to Nepal—a land where ancient traditions meet breathtaking landscapes, where every journey becomes a story, and where the Himalayas aren&apos;t just mountains, they&apos;re legends waiting to be explored.
           </p>
 
           {/* CTA Buttons */}

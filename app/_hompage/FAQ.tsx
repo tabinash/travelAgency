@@ -123,7 +123,7 @@ const Gallery = () => {
               className="text-gray-300 text-sm max-w-3xl mx-auto font-light"
               style={{ fontFamily: 'Nunito, sans-serif' }}
             >
-              Nepal's beauty defies description. From golden hour at 5,000 meters to a tiger's gaze in Chitwan, these images capture what words can't—the raw, unfiltered magic of the Himalayas.
+              Nepal&apos;s beauty defies description. From golden hour at 5,000 meters to a tiger&apos;s gaze in Chitwan, these images capture what words can&apos;t—the raw, unfiltered magic of the Himalayas.
             </p>
           </div>
 

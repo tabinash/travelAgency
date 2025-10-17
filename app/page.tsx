@@ -6,7 +6,7 @@ import Testimonials from './_hompage/Testimonials';
 import DestinationHighlights from './_hompage/DestinationHighlights';
 import TrekkingAdventures from './_hompage/TrekkingAdventures';
 import CallToAction from './_hompage/CallToAction';
-import FAQ from './_hompage/FAQ';
+// import FAQ from './_hompage/FAQ';
 import TravelExperiences from './_hompage/TravelExperiences';
 
 const page = () => {

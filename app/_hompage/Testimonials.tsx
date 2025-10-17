@@ -14,7 +14,7 @@ const ReviewCard = ({ quote, name, role, rating }: Review) => {
       {/* Card Container */}
       <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-8 h-[240px] mb-6 flex flex-col justify-center transition-all duration-300 hover:bg-white/15">
         {/* Quote Icon */}
-        <div className="text-white/30 text-6xl font-serif mb-4 leading-none">"</div>
+        <div className="text-white/30 text-6xl font-serif mb-4 leading-none">&apos;</div>
         
         {/* Stars */}
         <div className="flex gap-1 mb-4">
@@ -123,7 +123,7 @@ const reviews: Review[] = [
   className="text-gray-300 text-sm max-w-3xl mx-auto font-light"
   style={{ fontFamily: 'Nunito, sans-serif' }}
 >
-  These are more than testimonials — they’re echoes from trails, moments shared under Himalayan skies, and friendships that began on winding mountain paths.
+  These are more than testimonials — they&apos;re echoes from trails, moments shared under Himalayan skies, and friendships that began on winding mountain paths.
 </p>
 
           </div>
